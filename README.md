@@ -92,3 +92,37 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Keep all additions fictional, local, and
 ## License
 
 Released under the [MIT License](LICENSE).
+
+---
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `WarRoom-Sentinel` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 14 |
+| **Primary Languages** | Python (7) |
+| **Tests** | Included |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `tests/` | Directory | 1 | Automated test suite |
+| `war_room/` | Directory | 7 | Project directory |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `CONTRIBUTING.md` | File | 1 | Documentation |
+| `LICENSE` | File | 1 | License terms |
+| `pyproject.toml` | File | 1 | Python project configuration and dependencies |
+| `README.md` | File | 1 | Project documentation |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install (editable)** | `pip install -e .` |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
